@@ -1,0 +1,14 @@
+
+{
+  "name": "verifeye-backend",
+  "version": "1.0.1",
+  "description": "Local SMTP/DNS verification server for VerifEye",
+  "main": "emailVerifier.js",
+  "scripts": {
+    "start": "node emailVerifier.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "VerifEye Audit Intelligence",
+  "description": "Professional-grade bulk email verification powered by Google Gemini and advanced client-side heuristics.",
+  "requestFramePermissions": []
+}
